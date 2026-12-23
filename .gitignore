@@ -1,0 +1,7 @@
+.venv/
+data/
+*.jsonl
+*.db
+.env
+LOG.md
+*_notes.ipynb
